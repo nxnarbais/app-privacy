@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Pawmodoro</title>
+    <meta
+      name="description"
+      content="Privacy policy and data deletion information for Pawmodoro on Android and iOS."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --fg: #1a1a1a;
+        --muted: #555;
+        --bg: #fafafa;
+        --border: #e0e0e0;
+        --link: #b45309;
+        --accent: #d97706;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fg: #e8e8e8;
+          --muted: #a8a8a8;
+          --bg: #121212;
+          --border: #333;
+          --link: #fbbf24;
+          --accent: #f59e0b;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 3rem;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu,
+          "Helvetica Neue", sans-serif;
+        line-height: 1.55;
+        color: var(--fg);
+        background: var(--bg);
+        max-width: 42rem;
+        margin-inline: auto;
+      }
+      header {
+        margin-bottom: 2rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+      h1 {
+        font-size: clamp(1.35rem, 4vw, 1.75rem);
+        font-weight: 700;
+        margin: 0 0 0.5rem;
+        line-height: 1.2;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin: 1.75rem 0 0.65rem;
+        font-weight: 650;
+        border-left: 3px solid var(--accent);
+        padding-left: 0.5rem;
+      }
+      p,
+      ul,
+      ol {
+        margin: 0 0 0.85rem;
+      }
+      ul,
+      ol {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      a {
+        color: var(--link);
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          monospace;
+        background: rgba(0, 0, 0, 0.05);
+        padding: 0.1rem 0.3rem;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+      @media (prefers-color-scheme: dark) {
+        code {
+          background: rgba(255, 255, 255, 0.1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>Pawmodoro</strong> · Android &amp; iOS app
+        <code>com.nxnarbais.pawmodoro</code><br />
+        <time datetime="2026-12-27">Last updated: December 27, 2026</time>
+      </p>
+    </header>
+
+    <main>
+      <p>
+        This privacy policy describes how <strong>Pawmodoro</strong> (“the
+        App”) handles information when you use it. Pawmodoro is a local-first
+        Pomodoro timer with a pixel cat companion that works offline by default.
+        When enabled in a build, it also offers an optional, invite-only
+        <strong>Friends</strong> feature.
+      </p>
+
+      <h2>Who is responsible</h2>
+      <p>
+        The developer of Pawmodoro (as shown on the Google Play and Apple App
+        Store listings) is responsible for the App. Pawmodoro does not use
+        third-party analytics services, advertising networks, or external
+        account providers.
+      </p>
+
+      <h2>Data stored locally on your device</h2>
+      <p>
+        Pawmodoro stores your focus and cat data locally inside the app sandbox
+        on your device:
+      </p>
+      <ul>
+        <li>
+          Timer state, focus session history, and optional session notes you
+          write.
+        </li>
+        <li>
+          Earned coins, wardrobe purchases and equipped items, Mystery Box
+          opens, Session Finds, cat bond points, and display preferences
+          (including Calm mode and cat behavior settings).
+        </li>
+        <li>
+          If you join <strong>Friends</strong>: your chosen display name, a
+          local cache of your friends’ cats, pending and recent interactions,
+          and a device-generated random bearer token.
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <strong>Android:</strong> Data is stored in the local Room SQLite
+          database and SharedPreferences. Android cloud backup and
+          device-to-device transfer are disabled
+          (<code>allowBackup="false"</code> and
+          <code>dataExtractionRules</code>).
+        </li>
+        <li>
+          <strong>iOS:</strong> Data is stored in the app sandbox
+          (<code>pawmodoro.json</code> in Application Support) and shared with
+          the Home Screen widget through the App Group
+          <code>group.com.nxnarbais.pawmodoro</code>. Active timers can also be
+          displayed on the Lock Screen and Dynamic Island via Live Activities.
+        </li>
+        <li>
+          <strong>Manual Export &amp; Import:</strong> You may optionally export
+          a JSON backup file to move your data between Android and iOS. Exports
+          include sessions, notes, purchases, box opens, equipped items, bond
+          points, and—if you joined Friends—your display name and bearer token.
+          Exported files stay under your control and are never sent to the
+          developer. Because the file contains your Friends token if you joined,
+          keep it private. Cat behavior preferences and Android app-blocking
+          lists are never included in exports.
+        </li>
+      </ul>
+
+      <h2>Optional Android permissions (Focus App Blocking &amp; Floating Cat)</h2>
+      <p>
+        These permissions are optional and only requested when you turn on the
+        corresponding feature:
+      </p>
+      <ul>
+        <li>
+          <strong>Usage access (<code>PACKAGE_USAGE_STATS</code>)</strong>
+          <em>(Android only, optional)</em>: Used solely on your device during
+          an active focus session to detect when an app you chose to block comes
+          to the foreground so Pawmodoro can show its reminder screen. Your
+          blocked-app list and foreground app usage events stay strictly on your
+          device—they are never recorded as a usage history, never included in
+          exports, and never sent to any server or third party.
+        </li>
+        <li>
+          <strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>)</strong>
+          <em>(Android only, optional)</em>: Used only if you enable the
+          Floating Cat overlay or Focus App Blocking.
+        </li>
+        <li>
+          <strong>Foreground services, Notifications &amp; Exact alarms (Android)
+          / Notifications &amp; Live Activities (iOS):</strong> Used locally for
+          timely focus and break alerts, active timer display, optional floating
+          cat and app blocking, and (on Android, when Friends is joined)
+          periodic background checks for incoming “Sit with me” requests.
+        </li>
+      </ul>
+
+      <h2>Optional Friends feature (invite-only server)</h2>
+      <p>
+        The <strong>Friends</strong> feature is inactive unless your app build
+        is configured with a friends server URL and you explicitly join using an
+        invite code. No email address, phone number, password, or third-party
+        sign-in is required.
+      </p>
+      <p>
+        <strong>Data sent over HTTPS to and stored on the friends server:</strong>
+      </p>
+      <ul>
+        <li>
+          A random cat ID and the SHA-256 hash of a device-generated random
+          bearer token.
+        </li>
+        <li>Your chosen display name (1–24 characters).</li>
+        <li>Your equipped cat outfit (slot and item names).</li>
+        <li>
+          Your active focus or break timer end times (sent as remaining
+          durations). Turning off <strong>Show when I’m working</strong> makes
+          your cat appear resting and stops post-session nap visits.
+        </li>
+        <li>
+          Mutual friendships created via single-use invite codes
+          (<code>PAW-XXXX-XXXX</code>, expiring after 24 hours).
+        </li>
+        <li>
+          Transient friend interactions (pets, coffees, flowers, post-session
+          naps, and “Sit with me” company requests) held until delivered and
+          acknowledged. “Sit with me” requests automatically expire after 1
+          hour.
+        </li>
+        <li>
+          An optional shop catalog version check (<code>catalog_version</code>)
+          to receive new shop items without an app update.
+        </li>
+      </ul>
+      <p><strong>Data never sent to the friends server:</strong></p>
+      <ul>
+        <li>
+          Session history, session notes, streaks, last-seen timestamps, coins,
+          Mystery Box opens, Session Finds, cat bond points, cat behavior
+          settings, or Android app-blocking choices and app usage data.
+        </li>
+      </ul>
+      <p>
+        <strong>Background sync:</strong> When you join Friends, the App syncs
+        roughly once per minute while it (or the Android floating cat) is
+        visible. On Android, a background job checks at most every 15 minutes
+        for incoming “Sit with me” requests. On iOS, the optional Friend Home
+        Screen widget periodically fetches friends’ current status.
+      </p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>
+          We do not sell or share your personal information with third parties
+          or data brokers.
+        </li>
+        <li>
+          We do not show ads, collect advertising IDs, track you across apps or
+          websites, or include third-party analytics or telemetry SDKs.
+        </li>
+        <li>
+          We do not offer real-money purchases or gambling; Mystery Boxes use
+          only coins earned from completed focus sessions.
+        </li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>
+        Pawmodoro is not directed at children under 13 (or the minimum age
+        required in your region) and does not knowingly collect personal
+        information from children.
+      </p>
+
+      <h2 id="data-deletion">Data retention &amp; deleting your data</h2>
+      <ul>
+        <li>
+          <strong>Delete your Friends account from the App:</strong> Go to
+          <strong>Friends → Leave</strong>. This immediately deletes your cat
+          profile, hashed token, display name, timer and outfit status,
+          friendships, pending interactions, and active invite codes from the
+          friends server (<code>DELETE /v1/me</code> with cascading deletes).
+        </li>
+        <li>
+          <strong>Remove a single friend:</strong> Use <strong>Unfriend</strong>
+          in the Friends tab to delete that friendship and any pending
+          interactions between you on the server.
+        </li>
+        <li>
+          <strong>Delete local device data:</strong> Uninstall Pawmodoro, or
+          on Android go to <strong>Settings → Apps → Pawmodoro → Storage →
+          Clear data / Clear storage</strong>. Delete any manually exported JSON
+          backup files yourself.
+        </li>
+        <li>
+          <strong>If you uninstalled before leaving Friends:</strong> Because
+          Pawmodoro does not collect an email address or password, if you no
+          longer have the device or an exported backup file containing your cat
+          token, contact the developer through the Google Play or Apple App
+          Store listing with your display name (and helpful context such as a
+          friend’s display name or approximate join date) to request manual
+          removal from the friends server.
+        </li>
+      </ul>
+      <p>
+        <strong>Retention summary:</strong> Friends server records remain only
+        while you participate in Friends and are deleted immediately when you
+        choose <strong>Leave</strong>. Delivered interactions are deleted on
+        acknowledgment, “Sit with me” requests expire after 1 hour, and invite
+        codes expire after 24 hours.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        The developer may update this page when the App or its privacy practices
+        change. The “Last updated” date at the top will be revised accordingly.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or deletion requests for
+        <strong>Pawmodoro</strong>, use the developer contact details on the
+        Google Play or Apple App Store listing.
+      </p>
+    </main>
+  </body>
+</html>
