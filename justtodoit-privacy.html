@@ -84,7 +84,8 @@
       <p class="meta">
         <strong>Just Todo It</strong> · Android app
         <code>com.justtodoit.app</code><br />
-        <time datetime="2026-05-03">Last updated: May 3, 2026</time>
+        Developer: <strong>Nicolas Narbais</strong><br />
+        <time datetime="2026-12-27">Last updated: December 27, 2026</time>
       </p>
     </header>
 
@@ -98,18 +99,15 @@
 
       <h2>Who is responsible</h2>
       <p>
-        The developer of the App (as shown on the
+        <strong>Nicolas Narbais</strong>, the developer of the App (as shown on
+        the
         <a
           href="https://play.google.com/store/apps/details?id=com.justtodoit.app"
           >Google Play</a
         >
-        listing) is responsible for the App’s behavior on your device.
+        listing), is responsible for the App’s behavior on your device.
         Google processes account and Tasks data under
         <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.
-        If the App is configured to use Supabase, Supabase processes
-        authentication data under
-        <a href="https://supabase.com/privacy">Supabase’s Privacy Policy</a>
-        (see also the Supabase section below).
       </p>
 
       <h2>Information the App accesses</h2>
@@ -134,22 +132,6 @@
           so you can see which account is active.
         </li>
       </ul>
-
-      <h2>Optional Supabase authentication</h2>
-      <p>
-        Depending on app configuration, after you sign in
-        with Google the App may exchange your Google <strong>ID token</strong>
-        with <a href="https://supabase.com/">Supabase</a> Auth
-        (<code>signInWithIdToken</code>) to create a session. If Supabase is not
-        configured or the exchange fails, the App can still operate in a
-        “direct” mode using only the Google account session on the device.
-      </p>
-      <p>
-        When Supabase is used, Supabase processes authentication data under
-        <a href="https://supabase.com/privacy">Supabase’s Privacy Policy</a>.
-        The App uses Supabase’s public (anon) project key in the client; it does
-        not embed a secret database password in the distributed app.
-      </p>
 
       <h2>Data stored on your device</h2>
       <p>
@@ -177,8 +159,7 @@
         </li>
         <li>
           The App does not require you to create a custom “Just Todo It” server
-          account; sign-in is through Google (and optionally Supabase Auth as a
-          session layer).
+          account; sign-in is through Google.
         </li>
       </ul>
 
@@ -191,8 +172,7 @@
 
       <h2>International users</h2>
       <p>
-        Google and Supabase (if used) may process data in countries where they
-        operate. See their policies for details on transfers and legal bases.
+        Google may process data in countries where it operates. See their policies for details on transfers and legal bases.
       </p>
 
       <h2>Changes to this policy</h2>
@@ -217,30 +197,53 @@
 
       <h2 id="data-deletion">Deleting your data (Just Todo It)</h2>
       <p>
+        See the dedicated
+        <a
+          href="https://nxnarbais.github.io/app-privacy/justtodoit-account-deletion.html"
+          >Account &amp; Data Deletion page</a
+        >
+        for full instructions.
+      </p>
+      <p>
         <strong>Just Todo It</strong> does not create a separate “Just Todo It”
-        login. You sign in with <strong>Google</strong>; your tasks live in
+        login or store your data on developer-operated servers. You sign in with
+        <strong>Google</strong>; your tasks live in
         <strong>Google Tasks</strong> under your Google account.
       </p>
       <p><strong>To stop this app from accessing your Google account</strong></p>
       <ol>
         <li>
           Open
-          <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a>
-          and remove <strong>Just Todo It</strong> (or the app name shown for this OAuth client).
+          <a href="https://myaccount.google.com/connections"
+            >Google Account → Third-party apps &amp; services</a
+          >
+          (also reachable at
+          <a href="https://myaccount.google.com/permissions"
+            >myaccount.google.com/permissions</a
+          >) and remove <strong>Just Todo It</strong> (or the app name shown for
+          this OAuth client).
         </li>
         <li>
-          In the App, use <strong>Sign out</strong> if available, then
-          <strong>Clear storage</strong> / <strong>Clear data</strong> for the
-          app in Android settings, or <strong>uninstall</strong> the App. That
-          removes local caches and queued changes on the device.
+          In the App, go to <strong>Settings → Account</strong> and tap
+          <strong>Delete app data &amp; sign out</strong> (or
+          <strong>Sign out</strong> on earlier versions). Without opening the
+          App, use <strong>Clear storage</strong> / <strong>Clear data</strong>
+          in Android settings, or <strong>uninstall</strong> the App. That
+          removes your local profile, cached tasks, pending sync queue, and
+          settings from the device.
         </li>
       </ol>
       <p><strong>What is deleted vs kept</strong></p>
       <ul>
         <li>
-          <strong>Removed from the device</strong> when you clear app data or
-          uninstall: locally cached tasks, settings, and pending sync queues
-          stored only on the device.
+          <strong>Removed from the device immediately (0-day retention)</strong>
+          when you use <strong>Delete app data &amp; sign out</strong>, clear
+          app storage, or uninstall: locally cached tasks, profile info,
+          settings, and pending sync queues stored only on the device.
+        </li>
+        <li>
+          <strong>Stored on developer servers:</strong> None. No backend
+          database stores your account, profile, or tasks.
         </li>
         <li>
           <strong>Not deleted by this App</strong>: your task lists and tasks in
@@ -248,23 +251,19 @@
           (e.g. tasks.google.com or another Google Tasks client) if you want
           them gone from Google.
         </li>
-        <li>
-          If your build uses <strong>Supabase</strong> Auth, authentication
-          metadata is processed by Supabase per their policies; sign out and
-          revoke Google access as above, and contact the developer via Play if
-          you need help with Supabase-side deletion.
-        </li>
       </ul>
       <p>
         There is no extra retention period for local device data beyond what
-        Android keeps after uninstall (if any). Google and Supabase retention
-        follow their own policies.
+        Android keeps after uninstall (if any). Google retention follows its own
+        policies.
       </p>
 
       <h2>Contact</h2>
       <p>
-        For privacy questions about <strong>Just Todo It</strong>, use the
-        contact details on the
+        For privacy questions about <strong>Just Todo It</strong>, contact
+        <strong>Nicolas Narbais</strong> at
+        <a href="mailto:nicolas.narbais@gmail.com">nicolas.narbais@gmail.com</a>
+        or use the contact details on the
         <a
           href="https://play.google.com/store/apps/details?id=com.justtodoit.app"
           >Google Play</a

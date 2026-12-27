@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Account &amp; Data Deletion — Just Todo It</title>
+    <meta
+      name="description"
+      content="How to revoke Google account access and delete your data for the Just Todo It Android app (com.justtodoit.app)."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --fg: #1a1a1a;
+        --muted: #555;
+        --bg: #fafafa;
+        --border: #e0e0e0;
+        --link: #0b57d0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fg: #e8e8e8;
+          --muted: #a8a8a8;
+          --bg: #121212;
+          --border: #333;
+          --link: #8ab4f8;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 3rem;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu,
+          "Helvetica Neue", sans-serif;
+        line-height: 1.55;
+        color: var(--fg);
+        background: var(--bg);
+        max-width: 42rem;
+        margin-inline: auto;
+      }
+      header {
+        margin-bottom: 2rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+      h1 {
+        font-size: clamp(1.35rem, 4vw, 1.75rem);
+        font-weight: 700;
+        margin: 0 0 0.5rem;
+        line-height: 1.2;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin: 1.75rem 0 0.65rem;
+        font-weight: 650;
+      }
+      p,
+      ul,
+      ol {
+        margin: 0 0 0.85rem;
+      }
+      ul,
+      ol {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      a {
+        color: var(--link);
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="meta">
+        <strong>Just Todo It</strong> · Android app
+        <code>com.justtodoit.app</code><br />
+        Developer: <strong>Nicolas Narbais</strong><br />
+        <time datetime="2026-12-27">Last updated: December 27, 2026</time>
+      </p>
+    </header>
+
+    <main>
+      <p>
+        <strong>Just Todo It</strong> (developed by
+        <strong>Nicolas Narbais</strong>) is a client for
+        <strong>Google Tasks</strong>. The App does <strong>not</strong> create
+        a separate Just Todo It user account and does <strong>not</strong> store
+        your profile, task lists, or tasks on any developer-operated server.
+        Sign-in uses your existing <strong>Google account</strong> via OAuth.
+      </p>
+
+      <h2>How to delete your account connection and app data</h2>
+      <p>
+        You can disconnect Just Todo It from your Google account and erase all
+        app data using the steps below, whether or not the App is still
+        installed:
+      </p>
+      <ol>
+        <li>
+          <strong>Revoke Just Todo It’s access to your Google account.</strong>
+          From any browser (even if you have already uninstalled the App), open
+          <a href="https://myaccount.google.com/connections"
+            >Google Account → Third-party apps &amp; services</a
+          >
+          (also reachable at
+          <a href="https://myaccount.google.com/permissions"
+            >myaccount.google.com/permissions</a
+          >), select <strong>Just Todo It</strong>, and choose
+          <strong>Delete all connections you have with Just Todo It</strong> /
+          <strong>Remove access</strong>.
+        </li>
+        <li>
+          <strong>Delete all data stored locally by Just Todo It.</strong>
+          <ul>
+            <li>
+              <strong>In the App:</strong> Open
+              <strong>Just Todo It → Settings → Account</strong> and tap
+              <strong>Delete app data &amp; sign out</strong> (or
+              <strong>Sign out</strong> on earlier versions).
+            </li>
+            <li>
+              <strong>Without opening the App:</strong> Open Android
+              <strong>Settings → Apps → Just Todo It → Storage &amp; cache → Clear storage</strong>,
+              or <strong>uninstall</strong> the App.
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>Optional — Delete your tasks in Google Tasks or your Google account.</strong>
+          Your task lists and tasks live in Google Tasks under your Google
+          account, not on developer servers. To delete tasks or lists, use
+          <a href="https://tasks.google.com/">Google Tasks</a>. To delete your
+          Google account itself, visit
+          <a href="https://myaccount.google.com/deleteaccount"
+            >myaccount.google.com/deleteaccount</a
+          >.
+        </li>
+      </ol>
+
+      <h2>What data is deleted vs. kept (and retention period)</h2>
+      <ul>
+        <li>
+          <strong>Deleted immediately (0-day retention):</strong> Locally cached
+          Google Tasks lists and tasks, the pending offline change queue,
+          locally stored Google profile info (name and email), and local app
+          preferences (Quick Add tags, default list, theme, and reminder
+          settings) are deleted immediately when you use
+          <strong>Delete app data &amp; sign out</strong>, clear app storage, or
+          uninstall the App. Scheduled background sync jobs and daily reminder
+          alarms are also cancelled.
+        </li>
+        <li>
+          <strong>Stored on developer servers:</strong> <strong>None.</strong>
+          The developer does not operate a backend database storing user
+          accounts, profiles, or tasks.
+        </li>
+        <li>
+          <strong>Not deleted by Just Todo It:</strong> Your Google account and
+          your Google Tasks lists and items remain controlled by Google under
+          <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>
+          until you delete them in Google.
+        </li>
+      </ul>
+
+      <h2>Contact &amp; deletion inquiries</h2>
+      <p>
+        If you need help or want confirmation that no server-side data is held
+        for your account, email <strong>Nicolas Narbais</strong> at
+        <a
+          href="mailto:nicolas.narbais@gmail.com?subject=Just%20Todo%20It%20%E2%80%94%20Account%20%26%20Data%20Deletion%20Request"
+          >nicolas.narbais@gmail.com</a
+        >
+        with the Google account email used in the App.
+      </p>
+      <p>
+        See also:
+        <a href="https://nxnarbais.github.io/app-privacy/justtodoit-privacy.html"
+          >Privacy Policy</a
+        >
+        ·
+        <a href="https://play.google.com/store/apps/details?id=com.justtodoit.app"
+          >Just Todo It on Google Play</a
+        >
+      </p>
+    </main>
+  </body>
+</html>
