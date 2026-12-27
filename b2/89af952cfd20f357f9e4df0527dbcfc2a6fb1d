@@ -1,0 +1,18 @@
+index.html
+  h_c48f198b8665b9 1-102
+justtodoit-account-deletion.html
+  h_c48f198b8665b9 1-199
+justtodoit-privacy.html
+  h_c48f198b8665b9 87-88,102-103,108,162,175,199-206,209-210,217-224,227-233,239-246,257-258,263-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b289af952cfd20f357f9e4df0527dbcfc2a6fb1d",
+  "prompts": {},
+  "humans": {
+    "h_c48f198b8665b9": {
+      "author": "Nicolas Narbais <nicolas.narbais@gmail.com>"
+    }
+  }
+}
